@@ -16,7 +16,7 @@ Connects Claude to your [TullyDesk Voice](https://voice.tullydesk.com) AI recept
 Full guide: https://voice.tullydesk.com/help/claude
 
 ## What Claude can and cannot do
-Can look at calls, summaries, transcripts, voicemails, contacts, notes, tasks, appointments, orders, numbers, hours, team, reports and usage. Can add and update contacts, add notes, create and finish tasks, and mark calls done. Cannot send texts, place calls, delete anything, or change settings, blocked numbers, webhooks or billing. Disconnect any time under Integrations, Claude in TullyDesk Voice.
+Can look at how Tully is set up (its instructions, greeting and call rules) and the Knowledge base Tully answers from, so Claude follows how each business works. Can also look at calls, summaries, transcripts, voicemails, contacts, notes, tasks, appointments, orders, numbers, hours, team, reports and usage. Can add and update contacts, add notes, create and finish tasks, and mark calls done. Cannot send texts, place calls, delete anything, or change settings, blocked numbers, webhooks or billing. Disconnect any time under Integrations, Claude in TullyDesk Voice.
 
 ## Callers are told
 TullyDesk Voice answers calls as the business's virtual receptionist. When the business turns call recording on, Tully plays a recording notice at the start of every recorded call, so callers know before they speak. The business chooses its greeting, and the setup screen reminds it to say "virtual receptionist" so callers know they are talking with an AI. Claude only sees call summaries, transcripts and voicemails that the business's own account holds, and only after an account admin approves the connection.
