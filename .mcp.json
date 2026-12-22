@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tullydesk-voice": {
+      "type": "http",
+      "url": "https://voice.tullydesk.com/mcp"
+    }
+  }
+}
