@@ -1,6 +1,6 @@
 {
   "name": "tullydesk-voice",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "TullyDesk Voice",
   "description": "Work with your TullyDesk Voice AI receptionist from Claude: daily call digests, follow-up tasks for missed calls and contact notes. Callers hear a recording notice at the start of every recorded call, and Tully answers as the business's virtual receptionist.",
   "author": { "name": "Pilotwise, Inc", "url": "https://pilotwise.com" },
