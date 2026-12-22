@@ -6,6 +6,6 @@
   "homepage": "https://voice.tullydesk.com/help/claude",
   "license": "MIT",
     "keywords": ["phone", "receptionist", "calls", "voicemail", "crm", "tullydesk"],
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://voice.tullydesk.com/privacy"
 }
