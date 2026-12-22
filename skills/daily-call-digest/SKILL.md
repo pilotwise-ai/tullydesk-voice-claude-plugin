@@ -7,6 +7,7 @@ description: Summarize the calls, voicemails and open tasks from a TullyDesk Voi
 
 Use the TullyDesk Voice tools to build a short recap.
 
+0. First call `get_tully_setup`, and call `search_knowledge` if you need a fact about the business. Follow how this business works: its instructions, language, after-hours handling and call rules. Answer questions about the business only from its own Knowledge base, never from general knowledge. If it is not covered, say so.
 1. Call `list_calls` with `created_after` set to the start of the period the user asked for (default: today, in their time zone). Page with `starting_after` until you have all of them or about 50 calls.
 2. Call `list_voicemails` for the same period.
 3. Call `list_tasks` with `status` open.
