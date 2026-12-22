@@ -7,5 +7,8 @@
   "license": "MIT",
     "keywords": ["phone", "receptionist", "calls", "voicemail", "crm", "tullydesk"],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://voice.tullydesk.com/privacy"
+  "privacyPolicyUrl": "https://voice.tullydesk.com/privacy",
+    "repository": "https://github.com/pilotwise-ai/tullydesk-voice-claude-plugin",
+  "documentationUrl": "https://voice.tullydesk.com/help/claude",
+  "termsOfServiceUrl": "https://voice.tullydesk.com/terms"
 }
