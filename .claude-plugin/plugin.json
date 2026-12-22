@@ -1,14 +1,15 @@
 {
   "name": "tullydesk-voice",
   "version": "1.0.0",
+  "displayName": "TullyDesk Voice",
   "description": "Work with your TullyDesk Voice AI receptionist from Claude: daily call digests, follow-up tasks for missed calls, and quick contact notes.",
   "author": { "name": "Pilotwise, Inc", "url": "https://pilotwise.com" },
   "homepage": "https://voice.tullydesk.com/help/claude",
   "license": "MIT",
-    "keywords": ["phone", "receptionist", "calls", "voicemail", "crm", "tullydesk"],
+  "keywords": ["phone", "receptionist", "calls", "voicemail", "crm", "tullydesk"],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://voice.tullydesk.com/privacy",
-    "repository": "https://github.com/pilotwise-ai/tullydesk-voice-claude-plugin",
+  "repository": "https://github.com/pilotwise-ai/tullydesk-voice-claude-plugin",
   "documentationUrl": "https://voice.tullydesk.com/help/claude",
   "termsOfServiceUrl": "https://voice.tullydesk.com/terms"
 }
